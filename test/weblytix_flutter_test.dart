@@ -48,6 +48,7 @@ void main() {
     expect(order['v'], 1499);
     expect(order['p']['items'], [{'product_id': 'SKU1', 'quantity': 2}]);
     expect(Weblytix.debugState()['queue'], 0);
+    await Future<void>.delayed(const Duration(milliseconds: 400)); // saves are batched every 250 ms
     final saved = jsonDecode((await SharedPreferences.getInstance()).getString('weblytix_sdk') ?? '{}');
     expect(saved['install'], Weblytix.debugState()['install']);
   });

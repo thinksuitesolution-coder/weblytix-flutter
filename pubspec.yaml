@@ -1,0 +1,20 @@
+name: weblytix_flutter
+description: Weblytix app analytics for Flutter apps (Android and iOS) - users, screens, sales, offers and each logged-in user's activity.
+version: 1.0.0
+homepage: https://weblytix.in
+repository: https://github.com/thinksuitesolution-coder/weblytix-flutter
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ">=0.13.0 <2.0.0"
+  package_info_plus: ">=4.0.0 <10.0.0"
+  shared_preferences: ">=2.0.0 <3.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

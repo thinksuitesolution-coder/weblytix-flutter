@@ -10,6 +10,9 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
-      - name: Build the example app (Android)
+      - name: Build the example app (Android) with this Flutter's own Android template
         working-directory: example
-        run: flutter build apk --debug
+        run: |
+          rm -rf android
+          flutter create --platforms android --org com.weblytix --project-name weblytix_example .
+          flutter build apk --debug
